@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: MIRACLELINK
+## Notes: Arm the button, click anything, get its Wowhead Forever link to copy.
+## Version: 1.4.0
+## SavedVariables: MIRACLELINKDB
+
+Core.lua
+Bindings.xml

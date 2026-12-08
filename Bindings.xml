@@ -1,0 +1,11 @@
+<Bindings>
+	<Binding name="MIRACLELINK_ARM" header="MIRACLELINK" category="ADDONS">
+		MIRACLELINK_ToggleArm()
+	</Binding>
+	<Binding name="MIRACLELINK_NOW" category="ADDONS">
+		MIRACLELINK_LookupNow()
+	</Binding>
+	<Binding name="MIRACLELINK_PRICE" category="ADDONS">
+		MIRACLELINK_PriceNow()
+	</Binding>
+</Bindings>
